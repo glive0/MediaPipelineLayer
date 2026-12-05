@@ -218,3 +218,33 @@ Every baseline entry records the technology and purpose, project baseline versio
 | Deferred | Intentionally not selected for the initial architecture. |
 | Deprecated | No longer recommended for new use. |
 | Superseded | Replaced by a later approved baseline; retain the earlier version in history. |
+
+
+## 10. Shared Base-Player — MPL-LAB-002
+
+MPL-LAB-002 establishes a shared, reusable web Base-Player at the repository root under `player/`. The player is implemented with React and TypeScript using Video.js 10.8.0. It is a common foundation for all MediaPipelineLayer Labs and a starting point for future production web-player features; it is not the complete production application.
+
+### Architecture
+
+- **Single deployment:** One player application selects a playback adapter from an explicit playback configuration supplied by the caller. It must not infer the protocol from a URL.
+- **HLS:** Use `@videojs/react`, `@videojs/hlsjs-video`, and the selected compatible hls.js dependency. The implementation does not include VHS / `@videojs/http-streaming`.
+- **Direct WebRTC playback:** Use a separate SRS WHEP adapter based on the browser's native `RTCPeerConnection` API. The adapter owns WHEP signaling, ICE/peer connection lifecycle, media attachment, diagnostics, and cleanup.
+- **Publisher separation:** WHIP publishing is not part of the viewer Base-Player. Current controlled lab publishing uses FFmpeg into SRS for RTMP, RTMPS, and SRT. RootEncoder and browser WHIP publishing are outside this simulated-publisher scope unless a future Lab explicitly adds them.
+- **Media server:** SRS is the exclusive media-server platform for this project direction.
+- **Test media:** Reuse the canonical fixtures established by MPL-LAB-001 under the project-root `media/` directory; do not duplicate them in Lab folders.
+- **Testing:** Playwright provides browser automation for Chrome, Edge, and Firefox on Windows. Actual Safari validation is performed through revyl.ai using the already-configured MCP; Playwright WebKit is not considered equivalent to real Safari.
+
+### Implementation and validation status
+
+The implementation report records 9 unit tests, lint, production build, and 3 Chromium interface tests passing. The HLS adapter is loaded on demand. The build report identifies a 633.54 kB uncompressed (195.04 kB gzip) lazy HLS chunk and a dependency module-directive warning; these are recorded as follow-up optimization/inspection items.
+
+Live SRS playback has not yet been tested because the SRS service was unavailable and no HLS playlist was supplied. Real Safari/Revyl validation remains pending until a public HTTPS deployment is available. These are explicit outstanding integration gates and must not be represented as passed. Implementation completion is distinct from complete live-stream and cross-browser validation.
+
+### Repository organization
+
+- Shared player implementation: `/player`.
+- Shared browser automation utilities: `/tools/browser-test-harness`.
+- Canonical media fixtures: `/media`.
+- Lab-specific documentation, assessments, test results, and evidence: `/Labs/MPL-LAB-xxx/`, including `/Labs/MPL-LAB-002-Base-Player/`.
+
+See the [Master Recommendation Matrix](https://github.com/glive0/MediaPipelineLayer/blob/main/Master-Recommendation-Matrix.md) for the Lab tracker and recommendation status.
