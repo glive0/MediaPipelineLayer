@@ -37,3 +37,5 @@ recorded in [MPL-LAB-004 local protocol evidence](../../MPL-LAB-004-Infra/eviden
 The reusable application is at [`player/`](../../../player/); component
 dependencies and automated checks remain recorded in this Lab's evidence
 inventory.
+
+The consolidated cross-Lab assessment and test tracking are in [MPL-LAB-004 — Infrastructure Assessment](https://getopensys.atlassian.net/wiki/spaces/MediaPipel/pages/3211396/MPL-LAB-004+Infrastructure+Assessment) and its [Test Register](https://getopensys.atlassian.net/wiki/spaces/MediaPipel/pages/3211335/MPL-LAB-004+Test+Register).

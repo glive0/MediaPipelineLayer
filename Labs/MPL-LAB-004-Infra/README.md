@@ -12,6 +12,11 @@ SRS removes the RTC stream after timeout-based cleanup in 31.6–34.7 seconds
 across three post-correction repeats. Graceful WHIP session deletion remains
 unverified.
 
+## Authoritative Confluence Documentation
+
+- [MPL-LAB-004 — Infrastructure Assessment](https://getopensys.atlassian.net/wiki/spaces/MediaPipel/pages/3211396/MPL-LAB-004+Infrastructure+Assessment)
+- [MPL-LAB-004 — Test Register](https://getopensys.atlassian.net/wiki/spaces/MediaPipel/pages/3211335/MPL-LAB-004+Test+Register)
+
 ## Objective
 
 Establish a reusable, single-host assessment environment using the existing
@@ -66,7 +71,7 @@ RTMPS preflight are recorded in
 
 | Component | Candidate | Status | Evidence |
 |---|---|---|---|
-| SRS server | Official `ossrs/srs:v7.0-b0`, release version 7.0.218 | Under Evaluation - Official Beta Release | Image identity, four loopback ingests, HLS segment delivery, and WHEP playback verified; HLS browser playback and remote/production tests remain pending |
+| SRS server | Official `ossrs/srs:v7.0-b0`, release version 7.0.218 | Under Evaluation - Official Beta Release | Image identity, four loopback ingests, HLS segment delivery and WHEP playback verified. Media-01 HLS played in tested Chrome 158 and Edge 158; the tested Electron 43.8.13 / Chrome 150 runtime lacks AAC MediaSource support. Other browser and remote/production validation remain pending. |
 
 The image is pinned in the Compose file to the verified multi-platform digest
 `sha256:36c11cac65adac3e392da905d432df6a497e640ad58d177df958bf7e2e96386e`
@@ -78,7 +83,7 @@ This candidate does not replace the project's existing SRS v6.0-r3 baseline.
 
 | Ingest | Publisher fixture | Configured path | Current outcome |
 |---|---|---|---|
-| RTMP | Media-01, H.264/AAC | RTMP source -> HLS and WHEP conversion | SRS reported active ingest; HLS segment downloaded and decoded by FFmpeg. Shared-player HLS playback failed. |
+| RTMP | Media-01, H.264/AAC | RTMP source -> HLS and WHEP conversion | SRS reported active ingest; HLS segment downloaded and decoded by FFmpeg. Existing player HLS failed in tested Electron due to AAC MediaSource support; it played the same stream in tested Chrome and Edge. |
 | RTMPS | Media-01, H.264/AAC | Native SRS TLS listener -> HLS and WHEP conversion | Peer-verified loopback ingest passed using the local test certificate; HLS segment downloaded. |
 | SRT | Media-01, H.264/AAC | SRT-to-RTMP relay -> HLS and WHEP conversion | SRS reported active ingest using the configured stream ID; HLS segment downloaded. |
 | WHIP | Media-02, H.264/Opus | RTC source -> WHEP and RTC-to-RTMP/HLS relay | SRS reported active ingest; HLS segment downloaded; WHEP played live in the shared player at 1280x720. |

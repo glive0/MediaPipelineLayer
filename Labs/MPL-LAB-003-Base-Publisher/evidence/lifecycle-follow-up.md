@@ -28,3 +28,5 @@ termination across three post-correction repeats. The publisher's current
 established. See Lab-4 evidence for exact sample intervals and the wire-capture
 limitation. This follow-up documents the lifecycle finding; it does not claim
 graceful session teardown or change that behavior.
+
+The consolidated cross-Lab assessment and test tracking are in [MPL-LAB-004 — Infrastructure Assessment](https://getopensys.atlassian.net/wiki/spaces/MediaPipel/pages/3211396/MPL-LAB-004+Infrastructure+Assessment) and its [Test Register](https://getopensys.atlassian.net/wiki/spaces/MediaPipel/pages/3211335/MPL-LAB-004+Test+Register).
