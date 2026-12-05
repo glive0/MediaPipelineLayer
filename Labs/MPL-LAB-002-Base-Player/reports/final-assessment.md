@@ -33,11 +33,11 @@ The implementation follows the agreed architectural direction:
 
 ## 4. Limitations and Outstanding Evidence
 
-The following were not validated during the implementation run:
-- Live HLS playback: SRS was unavailable and no playlist was supplied.
-- Live WHEP playback: SRS was unavailable.
+The following were not validated during the original implementation run:
+- Live HLS playback: SRS was unavailable and no playlist was supplied at that time. MPL-LAB-004 later confirmed Media-01 playback in Chrome 158.0.8127.108 and Edge 158.0.4370.61; see the [canonical Lab-2 compatibility record](../../MPL-LAB-002-Player-Video.js/evidence/browser-compatibility.md).
+- Live WHEP playback: SRS was unavailable at implementation time; Lab-4 later confirmed local WHEP playback against its evaluation candidate.
 - Actual Safari playback: public HTTPS deployment is required before running the test through revyl.ai MCP.
-- Full cross-browser media compatibility: three Chromium interface tests do not establish Edge, Firefox or Safari media playback compatibility.
+- Full cross-browser media compatibility: the tested Chrome/Edge versions do not establish support for other browser versions, Firefox, Safari, or other Electron builds. Electron 43.8.13 / Chrome 150.0.7871.250 lacked AAC MediaSource support for the tested HLS stream.
 - End-to-end codec interoperability and A/V synchronization: require live SRS streams and canonical MPL-LAB-001 test fixtures.
 
 The production build also reported a 633.54 kB uncompressed (195.04 kB gzip) lazy HLS chunk and a dependency module-directive warning. These are follow-up optimization and dependency-review items.
@@ -46,7 +46,7 @@ The production build also reported a 633.54 kB uncompressed (195.04 kB gzip) laz
 
 The Base-Player implementation deliverable is complete based on the reported automated checks. The selected architecture is suitable to proceed as the shared MPL player foundation, with conditional acceptance pending live SRS HLS/WHEP playback and actual Safari validation.
 
-Do not claim that live-stream testing, complete browser compatibility, or end-to-end A/V synchronization has passed until the corresponding tests are executed and evidence is added.
+Do not claim complete browser compatibility or end-to-end A/V synchronization until the corresponding tests are executed and evidence is added. Local HLS/WHEP results are limited to the versions and SRS candidate documented by Lab-4.
 
 ## 6. Repository and Tracking
 

@@ -13,6 +13,18 @@ Both fixtures are deterministic synthetic content with a visible elapsed timer, 
 
 The encoded High Profile/Level 3.1 setting is specific to these test fixtures; it does not resolve or change the project's production H.264 profile decision.
 
+## Playback Compatibility Note
+
+Fixture validation establishes media generation and codec/container properties;
+it does not guarantee playback in every browser runtime. MPL-LAB-004 confirmed
+Media-01 H.264/AAC HLS playback in the shared Base Player in Chrome
+158.0.8127.108 and Edge 158.0.4370.61, where H.264 and AAC MediaSource
+support were present. Electron 43.8.13 / Chrome 150.0.7871.250 did not report
+AAC MediaSource support and failed when hls.js attempted to add the AAC source
+buffer. This is a tested runtime compatibility limitation, not a defect in the
+Media-01 fixture. See the [Lab-4 evidence](../Labs/MPL-LAB-004-Infra/evidence/local-protocol-validation.md)
+and [Base Player compatibility record](../Labs/MPL-LAB-002-Player-Video.js/evidence/browser-compatibility.md).
+
 ## Regeneration and Validation
 
 Use the existing FFmpeg 9.1 Gyan build. The generation script checks the exact build, required encoders, filters, and Windows font before encoding; it fails explicitly if any requirement is unavailable.

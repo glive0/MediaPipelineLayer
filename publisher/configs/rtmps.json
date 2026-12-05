@@ -1,0 +1,21 @@
+{
+  "protocol": "rtmps",
+  "mediaSource": "media\\fixtures\\h264-aac\\source.mkv",
+  "video": {
+    "codec": "copy"
+  },
+  "audio": {
+    "codec": "copy"
+  },
+  "srs": {
+    "host": "srs.example.invalid",
+    "port": 443,
+    "application": "live",
+    "streamName": "replace-me",
+    "queryParameters": {},
+    "tls": {
+      "verifyPeer": true,
+      "caFile": ""
+    }
+  }
+}

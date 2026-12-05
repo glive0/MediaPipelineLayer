@@ -1,0 +1,21 @@
+{
+  "protocol": "whip",
+  "mediaSource": "media\\fixtures\\h264-opus\\source.mkv",
+  "video": {
+    "codec": "copy"
+  },
+  "audio": {
+    "codec": "copy"
+  },
+  "whip": {
+    "endpoint": "https://srs.example.invalid:1985/rtc/v1/whip/?app=live&stream=replace-me",
+    "bearerToken": "",
+    "handshakeTimeoutMs": 5000,
+    "packetSize": 1200,
+    "timeout": "30s",
+    "tls": {
+      "verifyPeer": true,
+      "caFile": ""
+    }
+  }
+}

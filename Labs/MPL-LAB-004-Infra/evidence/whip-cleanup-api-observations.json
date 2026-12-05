@@ -1,0 +1,606 @@
+{
+  "description": "Sanitized one-second SRS API observations after local WHIP publisher stop; no raw HTTP bodies, credentials, or process listings.",
+  "trials": [
+    {
+      "repeat": "A",
+      "streamName": "mpl-lab4-whip-repro-20261205-t1",
+      "stopReturnedUtc": "2026-12-05T14:43:55.0249366Z",
+      "stopDurationMs": 230,
+      "stopExit": 0,
+      "firstAbsentUtc": "2026-12-05T14:44:26.6257838Z",
+      "cleanupSeconds": 31.6,
+      "samples": [
+        {
+          "utc": "2026-12-05T14:43:55.039384Z",
+          "stream": true,
+          "clientPresent": true
+        },
+        {
+          "utc": "2026-12-05T14:43:56.0847864Z",
+          "stream": true,
+          "clientPresent": true
+        },
+        {
+          "utc": "2026-12-05T14:43:57.1329989Z",
+          "stream": true,
+          "clientPresent": true
+        },
+        {
+          "utc": "2026-12-05T14:43:58.1496657Z",
+          "stream": true,
+          "clientPresent": true
+        },
+        {
+          "utc": "2026-12-05T14:43:59.1737232Z",
+          "stream": true,
+          "clientPresent": true
+        },
+        {
+          "utc": "2026-12-05T14:44:00.1893217Z",
+          "stream": true,
+          "clientPresent": true
+        },
+        {
+          "utc": "2026-12-05T14:44:01.2038672Z",
+          "stream": true,
+          "clientPresent": true
+        },
+        {
+          "utc": "2026-12-05T14:44:02.2297605Z",
+          "stream": true,
+          "clientPresent": true
+        },
+        {
+          "utc": "2026-12-05T14:44:03.2444113Z",
+          "stream": true,
+          "clientPresent": true
+        },
+        {
+          "utc": "2026-12-05T14:44:04.2635632Z",
+          "stream": true,
+          "clientPresent": true
+        },
+        {
+          "utc": "2026-12-05T14:44:05.2755111Z",
+          "stream": true,
+          "clientPresent": true
+        },
+        {
+          "utc": "2026-12-05T14:44:06.2875198Z",
+          "stream": true,
+          "clientPresent": true
+        },
+        {
+          "utc": "2026-12-05T14:44:07.3155131Z",
+          "stream": true,
+          "clientPresent": true
+        },
+        {
+          "utc": "2026-12-05T14:44:08.336595Z",
+          "stream": true,
+          "clientPresent": true
+        },
+        {
+          "utc": "2026-12-05T14:44:09.355969Z",
+          "stream": true,
+          "clientPresent": true
+        },
+        {
+          "utc": "2026-12-05T14:44:10.3824496Z",
+          "stream": true,
+          "clientPresent": true
+        },
+        {
+          "utc": "2026-12-05T14:44:11.3991873Z",
+          "stream": true,
+          "clientPresent": true
+        },
+        {
+          "utc": "2026-12-05T14:44:12.42002Z",
+          "stream": true,
+          "clientPresent": true
+        },
+        {
+          "utc": "2026-12-05T14:44:13.4316396Z",
+          "stream": true,
+          "clientPresent": true
+        },
+        {
+          "utc": "2026-12-05T14:44:14.4566199Z",
+          "stream": true,
+          "clientPresent": true
+        },
+        {
+          "utc": "2026-12-05T14:44:15.4680552Z",
+          "stream": true,
+          "clientPresent": true
+        },
+        {
+          "utc": "2026-12-05T14:44:16.490953Z",
+          "stream": true,
+          "clientPresent": true
+        },
+        {
+          "utc": "2026-12-05T14:44:17.5042817Z",
+          "stream": true,
+          "clientPresent": true
+        },
+        {
+          "utc": "2026-12-05T14:44:18.5189767Z",
+          "stream": true,
+          "clientPresent": true
+        },
+        {
+          "utc": "2026-12-05T14:44:19.5305948Z",
+          "stream": true,
+          "clientPresent": true
+        },
+        {
+          "utc": "2026-12-05T14:44:20.5409508Z",
+          "stream": true,
+          "clientPresent": true
+        },
+        {
+          "utc": "2026-12-05T14:44:21.5542309Z",
+          "stream": true,
+          "clientPresent": true
+        },
+        {
+          "utc": "2026-12-05T14:44:22.5636657Z",
+          "stream": true,
+          "clientPresent": true
+        },
+        {
+          "utc": "2026-12-05T14:44:23.5902479Z",
+          "stream": true,
+          "clientPresent": true
+        },
+        {
+          "utc": "2026-12-05T14:44:24.6035601Z",
+          "stream": true,
+          "clientPresent": true
+        },
+        {
+          "utc": "2026-12-05T14:44:25.6147307Z",
+          "stream": true,
+          "clientPresent": true
+        },
+        {
+          "utc": "2026-12-05T14:44:26.6257838Z",
+          "stream": false,
+          "clientPresent": false
+        }
+      ]
+    },
+    {
+      "repeat": "B",
+      "streamName": "mpl-lab4-whip-repro-20261205-r2",
+      "stopReturnedUtc": "2026-12-05T14:49:11.3402069Z",
+      "stopDurationMs": 96.7,
+      "stopExit": 0,
+      "firstAbsentUtc": "2026-12-05T14:49:46.0719331Z",
+      "cleanupSeconds": 34.73,
+      "samples": [
+        {
+          "utc": "2026-12-05T14:49:11.3756247Z",
+          "stream": true,
+          "clientPresent": true,
+          "clientTotal": 1
+        },
+        {
+          "utc": "2026-12-05T14:49:12.3960224Z",
+          "stream": true,
+          "clientPresent": true,
+          "clientTotal": 1
+        },
+        {
+          "utc": "2026-12-05T14:49:13.420806Z",
+          "stream": true,
+          "clientPresent": true,
+          "clientTotal": 1
+        },
+        {
+          "utc": "2026-12-05T14:49:14.4358557Z",
+          "stream": true,
+          "clientPresent": true,
+          "clientTotal": 1
+        },
+        {
+          "utc": "2026-12-05T14:49:15.4617886Z",
+          "stream": true,
+          "clientPresent": true,
+          "clientTotal": 1
+        },
+        {
+          "utc": "2026-12-05T14:49:16.4789534Z",
+          "stream": true,
+          "clientPresent": true,
+          "clientTotal": 1
+        },
+        {
+          "utc": "2026-12-05T14:49:17.4936953Z",
+          "stream": true,
+          "clientPresent": true,
+          "clientTotal": 1
+        },
+        {
+          "utc": "2026-12-05T14:49:18.5259588Z",
+          "stream": true,
+          "clientPresent": true,
+          "clientTotal": 1
+        },
+        {
+          "utc": "2026-12-05T14:49:19.5565046Z",
+          "stream": true,
+          "clientPresent": true,
+          "clientTotal": 1
+        },
+        {
+          "utc": "2026-12-05T14:49:20.5886463Z",
+          "stream": true,
+          "clientPresent": true,
+          "clientTotal": 1
+        },
+        {
+          "utc": "2026-12-05T14:49:21.6020305Z",
+          "stream": true,
+          "clientPresent": true,
+          "clientTotal": 1
+        },
+        {
+          "utc": "2026-12-05T14:49:22.631405Z",
+          "stream": true,
+          "clientPresent": true,
+          "clientTotal": 1
+        },
+        {
+          "utc": "2026-12-05T14:49:23.6593625Z",
+          "stream": true,
+          "clientPresent": true,
+          "clientTotal": 1
+        },
+        {
+          "utc": "2026-12-05T14:49:24.6817857Z",
+          "stream": true,
+          "clientPresent": true,
+          "clientTotal": 1
+        },
+        {
+          "utc": "2026-12-05T14:49:25.6997857Z",
+          "stream": true,
+          "clientPresent": true,
+          "clientTotal": 1
+        },
+        {
+          "utc": "2026-12-05T14:49:26.7280972Z",
+          "stream": true,
+          "clientPresent": true,
+          "clientTotal": 1
+        },
+        {
+          "utc": "2026-12-05T14:49:27.7472541Z",
+          "stream": true,
+          "clientPresent": true,
+          "clientTotal": 1
+        },
+        {
+          "utc": "2026-12-05T14:49:28.7698463Z",
+          "stream": true,
+          "clientPresent": true,
+          "clientTotal": 1
+        },
+        {
+          "utc": "2026-12-05T14:49:29.7809613Z",
+          "stream": true,
+          "clientPresent": true,
+          "clientTotal": 1
+        },
+        {
+          "utc": "2026-12-05T14:49:30.7946175Z",
+          "stream": true,
+          "clientPresent": true,
+          "clientTotal": 1
+        },
+        {
+          "utc": "2026-12-05T14:49:31.8155348Z",
+          "stream": true,
+          "clientPresent": true,
+          "clientTotal": 1
+        },
+        {
+          "utc": "2026-12-05T14:49:32.833643Z",
+          "stream": true,
+          "clientPresent": true,
+          "clientTotal": 1
+        },
+        {
+          "utc": "2026-12-05T14:49:33.8555317Z",
+          "stream": true,
+          "clientPresent": true,
+          "clientTotal": 1
+        },
+        {
+          "utc": "2026-12-05T14:49:34.8787338Z",
+          "stream": true,
+          "clientPresent": true,
+          "clientTotal": 1
+        },
+        {
+          "utc": "2026-12-05T14:49:35.8947422Z",
+          "stream": true,
+          "clientPresent": true,
+          "clientTotal": 1
+        },
+        {
+          "utc": "2026-12-05T14:49:36.9103333Z",
+          "stream": true,
+          "clientPresent": true,
+          "clientTotal": 1
+        },
+        {
+          "utc": "2026-12-05T14:49:37.9294576Z",
+          "stream": true,
+          "clientPresent": true,
+          "clientTotal": 1
+        },
+        {
+          "utc": "2026-12-05T14:49:38.9523217Z",
+          "stream": true,
+          "clientPresent": true,
+          "clientTotal": 1
+        },
+        {
+          "utc": "2026-12-05T14:49:39.9802706Z",
+          "stream": true,
+          "clientPresent": true,
+          "clientTotal": 1
+        },
+        {
+          "utc": "2026-12-05T14:49:40.991781Z",
+          "stream": true,
+          "clientPresent": true,
+          "clientTotal": 1
+        },
+        {
+          "utc": "2026-12-05T14:49:42.0134961Z",
+          "stream": true,
+          "clientPresent": true,
+          "clientTotal": 1
+        },
+        {
+          "utc": "2026-12-05T14:49:43.0288869Z",
+          "stream": true,
+          "clientPresent": true,
+          "clientTotal": 1
+        },
+        {
+          "utc": "2026-12-05T14:49:44.0425565Z",
+          "stream": true,
+          "clientPresent": true,
+          "clientTotal": 1
+        },
+        {
+          "utc": "2026-12-05T14:49:45.0558415Z",
+          "stream": true,
+          "clientPresent": true,
+          "clientTotal": 1
+        },
+        {
+          "utc": "2026-12-05T14:49:46.0719331Z",
+          "stream": false,
+          "clientPresent": false,
+          "clientTotal": 0
+        }
+      ]
+    },
+    {
+      "repeat": "C",
+      "streamName": "mpl-lab4-whip-repro-20261205-r3",
+      "stopReturnedUtc": "2026-12-05T14:49:48.4234515Z",
+      "stopDurationMs": 41.6,
+      "stopExit": 0,
+      "firstAbsentUtc": "2026-12-05T14:50:21.0453619Z",
+      "cleanupSeconds": 32.62,
+      "samples": [
+        {
+          "utc": "2026-12-05T14:49:48.4331449Z",
+          "stream": true,
+          "clientPresent": true,
+          "clientTotal": 1
+        },
+        {
+          "utc": "2026-12-05T14:49:49.4457596Z",
+          "stream": true,
+          "clientPresent": true,
+          "clientTotal": 1
+        },
+        {
+          "utc": "2026-12-05T14:49:50.4719155Z",
+          "stream": true,
+          "clientPresent": true,
+          "clientTotal": 1
+        },
+        {
+          "utc": "2026-12-05T14:49:51.490294Z",
+          "stream": true,
+          "clientPresent": true,
+          "clientTotal": 1
+        },
+        {
+          "utc": "2026-12-05T14:49:52.5164458Z",
+          "stream": true,
+          "clientPresent": true,
+          "clientTotal": 1
+        },
+        {
+          "utc": "2026-12-05T14:49:53.5305172Z",
+          "stream": true,
+          "clientPresent": true,
+          "clientTotal": 1
+        },
+        {
+          "utc": "2026-12-05T14:49:54.5450466Z",
+          "stream": true,
+          "clientPresent": true,
+          "clientTotal": 1
+        },
+        {
+          "utc": "2026-12-05T14:49:55.5648508Z",
+          "stream": true,
+          "clientPresent": true,
+          "clientTotal": 1
+        },
+        {
+          "utc": "2026-12-05T14:49:56.5773262Z",
+          "stream": true,
+          "clientPresent": true,
+          "clientTotal": 1
+        },
+        {
+          "utc": "2026-12-05T14:49:57.5945474Z",
+          "stream": true,
+          "clientPresent": true,
+          "clientTotal": 1
+        },
+        {
+          "utc": "2026-12-05T14:49:58.6315381Z",
+          "stream": true,
+          "clientPresent": true,
+          "clientTotal": 1
+        },
+        {
+          "utc": "2026-12-05T14:49:59.6591471Z",
+          "stream": true,
+          "clientPresent": true,
+          "clientTotal": 1
+        },
+        {
+          "utc": "2026-12-05T14:50:00.6836854Z",
+          "stream": true,
+          "clientPresent": true,
+          "clientTotal": 1
+        },
+        {
+          "utc": "2026-12-05T14:50:01.7078176Z",
+          "stream": true,
+          "clientPresent": true,
+          "clientTotal": 1
+        },
+        {
+          "utc": "2026-12-05T14:50:02.7176488Z",
+          "stream": true,
+          "clientPresent": true,
+          "clientTotal": 1
+        },
+        {
+          "utc": "2026-12-05T14:50:03.7329555Z",
+          "stream": true,
+          "clientPresent": true,
+          "clientTotal": 1
+        },
+        {
+          "utc": "2026-12-05T14:50:04.7444354Z",
+          "stream": true,
+          "clientPresent": true,
+          "clientTotal": 1
+        },
+        {
+          "utc": "2026-12-05T14:50:05.7594629Z",
+          "stream": true,
+          "clientPresent": true,
+          "clientTotal": 1
+        },
+        {
+          "utc": "2026-12-05T14:50:06.7696989Z",
+          "stream": true,
+          "clientPresent": true,
+          "clientTotal": 1
+        },
+        {
+          "utc": "2026-12-05T14:50:07.7864632Z",
+          "stream": true,
+          "clientPresent": true,
+          "clientTotal": 1
+        },
+        {
+          "utc": "2026-12-05T14:50:08.8113406Z",
+          "stream": true,
+          "clientPresent": true,
+          "clientTotal": 1
+        },
+        {
+          "utc": "2026-12-05T14:50:09.8278316Z",
+          "stream": true,
+          "clientPresent": true,
+          "clientTotal": 1
+        },
+        {
+          "utc": "2026-12-05T14:50:10.8450377Z",
+          "stream": true,
+          "clientPresent": true,
+          "clientTotal": 1
+        },
+        {
+          "utc": "2026-12-05T14:50:11.877276Z",
+          "stream": true,
+          "clientPresent": true,
+          "clientTotal": 1
+        },
+        {
+          "utc": "2026-12-05T14:50:12.8954049Z",
+          "stream": true,
+          "clientPresent": true,
+          "clientTotal": 1
+        },
+        {
+          "utc": "2026-12-05T14:50:13.9121999Z",
+          "stream": true,
+          "clientPresent": true,
+          "clientTotal": 1
+        },
+        {
+          "utc": "2026-12-05T14:50:14.9277461Z",
+          "stream": true,
+          "clientPresent": true,
+          "clientTotal": 1
+        },
+        {
+          "utc": "2026-12-05T14:50:15.9447742Z",
+          "stream": true,
+          "clientPresent": true,
+          "clientTotal": 1
+        },
+        {
+          "utc": "2026-12-05T14:50:16.955283Z",
+          "stream": true,
+          "clientPresent": true,
+          "clientTotal": 1
+        },
+        {
+          "utc": "2026-12-05T14:50:17.9715548Z",
+          "stream": true,
+          "clientPresent": true,
+          "clientTotal": 1
+        },
+        {
+          "utc": "2026-12-05T14:50:19.0148281Z",
+          "stream": true,
+          "clientPresent": true,
+          "clientTotal": 1
+        },
+        {
+          "utc": "2026-12-05T14:50:20.0337919Z",
+          "stream": true,
+          "clientPresent": true,
+          "clientTotal": 1
+        },
+        {
+          "utc": "2026-12-05T14:50:21.0453619Z",
+          "stream": false,
+          "clientPresent": false,
+          "clientTotal": 0
+        }
+      ]
+    }
+  ]
+}

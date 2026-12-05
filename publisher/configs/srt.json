@@ -1,0 +1,20 @@
+{
+  "protocol": "srt",
+  "mediaSource": "media\\fixtures\\h264-aac\\source.mkv",
+  "video": {
+    "codec": "copy"
+  },
+  "audio": {
+    "codec": "copy"
+  },
+  "srt": {
+    "host": "srs.example.invalid",
+    "port": 9000,
+    "mode": "caller",
+    "transType": "live",
+    "streamId": "",
+    "latencyMs": 120,
+    "passphrase": "",
+    "keyLength": 16
+  }
+}

@@ -1,0 +1,15 @@
+﻿MPL-LAB-003 local validation results
+Run time: 2026-12-05 18:51:41 +05:30
+FFmpeg: ffmpeg version 9.1-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers
+Network/SRS ingestion: not attempted
+RTMP configuration/capability validation: PASS (invoked outside repository; no network connection)
+RTMPS configuration/capability validation: PASS (invoked outside repository; no network connection)
+SRT configuration/capability validation: PASS (invoked outside repository; no network connection)
+WHIP FFmpeg muxer and H.264/Opus config validation: PASS (no network connection)
+WHIP auth/handshake/packet-size option construction and validation-output token omission: PASS
+Configurable H.264/AAC video/audio settings: PASS (encoder capabilities checked)
+Invalid copy/encode configuration diagnostic: PASS (exit 2)
+Lifecycle no-session status/idempotent-stop checks: PASS
+flv local muxer smoke test: PASS (2-second local file; no network)
+mpegts local muxer smoke test: PASS (2-second local file; no network)
+SRS integration for RTMP, RTMPS, SRT, and WHIP: PENDING INFRASTRUCTURE

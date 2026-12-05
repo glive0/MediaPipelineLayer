@@ -8,11 +8,13 @@ This document will evolve as Labs progress and decisions are approved. It record
 
 | Lab ID | Lab Name | Objective | Status | Documentation |
 |---|---|---|---|---|
-| MPL-LAB-001 | Base Media | Establish a standardized, reusable and validated media asset library for all MediaPipelineLayer Labs. | Assessment Completed | [GitHub folder](https://github.com/glive0/MediaPipelineLayer/tree/main/Labs/MPL-LAB-001-Base-Media) |
+| MPL-LAB-001 | Base Media | Establish a standardized, reusable and validated media asset library for all MediaPipelineLayer Labs. | Completed | [GitHub folder](https://github.com/glive0/MediaPipelineLayer/tree/main/Labs/MPL-LAB-001-Base-Media) |
+| MPL-LAB-002 | Player Video.js | Build a reusable browser player for HLS and SRS WHEP playback and assess its integration behavior. | Under Review | [GitHub folder](https://github.com/glive0/MediaPipelineLayer/tree/main/Labs/MPL-LAB-002-Player-Video.js) |
+| MPL-LAB-003 | Base Publisher | Provide a reusable, protocol-independent publisher for configurable SRS streams using canonical media fixtures. | Implementation Complete – SRS Integration Validation Pending | [Confluence Lab documentation](https://getopensys.atlassian.net/wiki/spaces/MediaPipel/pages/3145817/MPL-LAB-003+Base+Publisher) · [GitHub folder](https://github.com/glive0/MediaPipelineLayer/tree/main/Labs/MPL-LAB-003-Base-Publisher) |
 
-MPL-LAB-001 is the first registered MediaPipelineLayer Lab. No other Labs are registered.
+MPL-LAB-001 is complete; canonical media fixtures and validation evidence are established. MPL-LAB-002 is under review: Video.js 10.8.0 is implemented, while live SRS HLS/WHEP playback and actual Safari validation remain pending. MPL-LAB-003 implementation is complete; SRS integration validation is pending. Local capability/configuration checks for RTMP, RTMPS, SRT, and WHIP passed, as did local FLV/MPEG-TS smoke tests. Actual SRS ingestion for all four protocols remains pending; live publishing process lifecycle and graceful WHIP session cleanup are unverified. FFmpeg runtime stderr and process listings are sensitive because bearer-token redaction is incomplete. No final Lab 3 publisher recommendation is based on local validation alone.
 
-Use the status values **Proposed**, **In Progress**, **Assessment Completed**, **Recommendation Submitted**, **Under Review**, **Completed**, or **Archived**. Assign IDs sequentially in the form `MPL-LAB-001`, `MPL-LAB-002`, and so on. Link each Lab's Confluence page and GitHub folder when those locations are available.
+Use the status values **Proposed**, **In Progress**, **Assessment Completed**, **Recommendation Submitted**, **Under Review**, **Completed**, **Implementation Complete – SRS Integration Validation Pending**, or **Archived**. Assign IDs sequentially in the form `MPL-LAB-001`, `MPL-LAB-002`, and so on. Link each Lab's Confluence page and GitHub folder when those locations are available.
 
 ## 3. Master Recommendation Matrix
 

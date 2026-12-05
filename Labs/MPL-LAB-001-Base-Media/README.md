@@ -17,3 +17,9 @@ Both fixtures target 1800 seconds, 1280x720, constant 30 FPS, H.264/AVC at appro
 Read [assessment/methodology.md](assessment/methodology.md) for controlled generation and verification methods. Evidence files under `evidence/` record the exact FFmpeg build, capabilities, commands, FFprobe metadata, and checksums. The final conclusion is in `reports/final-assessment.md`.
 
 Future Labs should reuse `media/fixtures/` and must not duplicate the large media files in Lab folders.
+
+Codec compatibility for a downstream playback runtime is separate from
+fixture validity. Lab-4 played Media-01 H.264/AAC HLS in the tested Chrome and
+Edge versions, while its original Electron/Chrome runtime lacked AAC
+MediaSource support. See the [shared media playback note](../../media/README.md#playback-compatibility-note)
+and [Lab-4 evidence](../MPL-LAB-004-Infra/evidence/local-protocol-validation.md).
