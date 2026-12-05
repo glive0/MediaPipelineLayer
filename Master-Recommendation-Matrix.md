@@ -1,6 +1,6 @@
 ## 1. Purpose
 
-Each Lab independently assesses a specific MediaPipelineLayer capability and produces its own recommendation and conclusion. The [Master Project Document](https://github.com/glive0/MediaPipelineLayer/blob/main/Master-Project-Document.md) defines the project direction; this matrix consolidates Lab recommendations so the complete architecture can be evaluated and an implementation plan derived.
+Each Lab independently assesses a specific MediaPipelineLayer capability and produces its own recommendation and conclusion. The [Master Project Document](https://github.com/glive0/MediaPipelineLayer/blob/main/Master-Project-Document.md), including its Technology and Version Baseline, defines the project direction; this matrix consolidates Lab recommendations so the complete architecture can be evaluated and an implementation plan derived.
 
 This document will evolve as Labs progress and decisions are approved. It records evidence and decisions, not unverified assumptions.
 
@@ -15,10 +15,10 @@ Use the status values **Proposed**, **In Progress**, **Assessment Completed**, *
 
 ## 3. Master Recommendation Matrix
 
-| Lab ID | Assessment Area | Recommendation | Outcome | Rationale | Implementation Impact | Decision Status |
-|---|---|---|---|---|---|---|
+| Lab ID | Technology / Component | Assessment Area | Version Evaluated by Lab | Recommended Version | Version Compatibility Findings | Recommendation | Outcome | Rationale | Implementation Impact | Decision Status | Upgrade or Migration Implications | Related Lab Reference |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
 
-No Lab recommendations have been submitted, and no matrix decision rows are approved at initialization. Do not assign an Outcome until there is supporting evidence or an explicitly approved project decision.
+No Lab recommendations have been submitted, and no matrix decision rows are approved at initialization. No version recommendation or compatibility finding is inferred from the project baseline or upstream release notes. Populate these fields only when a Lab submits evidence or an explicitly approved project decision is recorded. Link the related Lab by its `MPL-LAB-*` ID and its Confluence page or GitHub folder when available; do not copy the full technology baseline into this matrix.
 
 Allowed Outcome values: **Accepted**, **Conditionally Accepted**, **Rejected**, or **Inconclusive**.
 
