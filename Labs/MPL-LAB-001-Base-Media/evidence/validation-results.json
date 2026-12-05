@@ -1,0 +1,565 @@
+{
+    "labId":  "MPL-LAB-001",
+    "validatedAt":  "2026-12-05T15:04:19.7344768+05:30",
+    "ffmpegVersion":  "9.1-full_build-www.gyan.dev",
+    "overallStatus":  "Validated",
+    "checks":  [
+                   {
+                       "fixture":  "Media-01",
+                       "check":  "Container duration \u003e= 1800 seconds",
+                       "passed":  true,
+                       "actual":  "1800.021s",
+                       "expected":  "\u003e= 1800s"
+                   },
+                   {
+                       "fixture":  "Media-01",
+                       "check":  "Matroska container",
+                       "passed":  true,
+                       "actual":  "matroska,webm",
+                       "expected":  "matroska"
+                   },
+                   {
+                       "fixture":  "Media-01",
+                       "check":  "Video codec",
+                       "passed":  true,
+                       "actual":  "h264",
+                       "expected":  "h264"
+                   },
+                   {
+                       "fixture":  "Media-01",
+                       "check":  "Video profile and level",
+                       "passed":  true,
+                       "actual":  "High, level 31",
+                       "expected":  "High, Level 3.1 (fixture-only)"
+                   },
+                   {
+                       "fixture":  "Media-01",
+                       "check":  "Resolution and pixel format",
+                       "passed":  true,
+                       "actual":  "1280x720, yuv420p",
+                       "expected":  "1280x720, yuv420p"
+                   },
+                   {
+                       "fixture":  "Media-01",
+                       "check":  "Reported frame rates",
+                       "passed":  true,
+                       "actual":  "r=30/1, avg=30/1",
+                       "expected":  "30/1 for both"
+                   },
+                   {
+                       "fixture":  "Media-01",
+                       "check":  "Video B-frames",
+                       "passed":  true,
+                       "actual":  "0",
+                       "expected":  "0"
+                   },
+                   {
+                       "fixture":  "Media-01",
+                       "check":  "Decoded frame count",
+                       "passed":  true,
+                       "actual":  "54000",
+                       "expected":  "54000"
+                   },
+                   {
+                       "fixture":  "Media-01",
+                       "check":  "Constant 30 FPS timestamps",
+                       "passed":  true,
+                       "actual":  "max interval error 0.000667s",
+                       "expected":  "max error \u003c= 0.0011s"
+                   },
+                   {
+                       "fixture":  "Media-01",
+                       "check":  "Two-second GOP/keyframe spacing",
+                       "passed":  true,
+                       "actual":  "900 keyframes; max interval error 0.000000s",
+                       "expected":  "keyframe at start and every 2s"
+                   },
+                   {
+                       "fixture":  "Media-01",
+                       "check":  "Video payload bitrate",
+                       "passed":  true,
+                       "actual":  "2500.62 kbps",
+                       "expected":  "2125-2875 kbps around 2500 kbps target"
+                   },
+                   {
+                       "fixture":  "Media-01",
+                       "check":  "Audio codec/profile",
+                       "passed":  true,
+                       "actual":  "aac, LC",
+                       "expected":  "aac, LC"
+                   },
+                   {
+                       "fixture":  "Media-01",
+                       "check":  "Audio sample rate/channels/layout",
+                       "passed":  true,
+                       "actual":  "48000 Hz, 2 channels, stereo",
+                       "expected":  "48000 Hz, stereo"
+                   },
+                   {
+                       "fixture":  "Media-01",
+                       "check":  "Decoded audio duration",
+                       "passed":  true,
+                       "actual":  "18000 x 100 ms windows",
+                       "expected":  "18000-18001 windows"
+                   },
+                   {
+                       "fixture":  "Media-01",
+                       "check":  "Audio payload bitrate",
+                       "passed":  true,
+                       "actual":  "127.94 kbps",
+                       "expected":  "110-145 kbps around 128 kbps target"
+                   },
+                   {
+                       "fixture":  "Media-01",
+                       "check":  "Visual marker count and timing",
+                       "passed":  true,
+                       "actual":  "1800 samples; 180 visible markers",
+                       "expected":  "180 visible markers at 0, 10, ... 1790 seconds"
+                   },
+                   {
+                       "fixture":  "Media-01",
+                       "check":  "Audio marker count and timing",
+                       "passed":  true,
+                       "actual":  "180 decoded markers; baseline RMS 409.51",
+                       "expected":  "180 markers"
+                   },
+                   {
+                       "fixture":  "Media-01",
+                       "check":  "Audio/video marker alignment",
+                       "passed":  true,
+                       "actual":  "max measured offset 0.000s",
+                       "expected":  "\u003c= 0.150s"
+                   },
+                   {
+                       "fixture":  "Media-01",
+                       "check":  "Full-stream decode",
+                       "passed":  true,
+                       "actual":  "FFmpeg exit 0; log bytes 0",
+                       "expected":  "exit 0 with no decoder errors"
+                   },
+                   {
+                       "fixture":  "Media-02",
+                       "check":  "Container duration \u003e= 1800 seconds",
+                       "passed":  true,
+                       "actual":  "1800.008s",
+                       "expected":  "\u003e= 1800s"
+                   },
+                   {
+                       "fixture":  "Media-02",
+                       "check":  "Matroska container",
+                       "passed":  true,
+                       "actual":  "matroska,webm",
+                       "expected":  "matroska"
+                   },
+                   {
+                       "fixture":  "Media-02",
+                       "check":  "Video codec",
+                       "passed":  true,
+                       "actual":  "h264",
+                       "expected":  "h264"
+                   },
+                   {
+                       "fixture":  "Media-02",
+                       "check":  "Video profile and level",
+                       "passed":  true,
+                       "actual":  "High, level 31",
+                       "expected":  "High, Level 3.1 (fixture-only)"
+                   },
+                   {
+                       "fixture":  "Media-02",
+                       "check":  "Resolution and pixel format",
+                       "passed":  true,
+                       "actual":  "1280x720, yuv420p",
+                       "expected":  "1280x720, yuv420p"
+                   },
+                   {
+                       "fixture":  "Media-02",
+                       "check":  "Reported frame rates",
+                       "passed":  true,
+                       "actual":  "r=30/1, avg=30/1",
+                       "expected":  "30/1 for both"
+                   },
+                   {
+                       "fixture":  "Media-02",
+                       "check":  "Video B-frames",
+                       "passed":  true,
+                       "actual":  "0",
+                       "expected":  "0"
+                   },
+                   {
+                       "fixture":  "Media-02",
+                       "check":  "Decoded frame count",
+                       "passed":  true,
+                       "actual":  "54000",
+                       "expected":  "54000"
+                   },
+                   {
+                       "fixture":  "Media-02",
+                       "check":  "Constant 30 FPS timestamps",
+                       "passed":  true,
+                       "actual":  "max interval error 0.000667s",
+                       "expected":  "max error \u003c= 0.0011s"
+                   },
+                   {
+                       "fixture":  "Media-02",
+                       "check":  "Two-second GOP/keyframe spacing",
+                       "passed":  true,
+                       "actual":  "900 keyframes; max interval error 0.000000s",
+                       "expected":  "keyframe at start and every 2s"
+                   },
+                   {
+                       "fixture":  "Media-02",
+                       "check":  "Video payload bitrate",
+                       "passed":  true,
+                       "actual":  "2500.63 kbps",
+                       "expected":  "2125-2875 kbps around 2500 kbps target"
+                   },
+                   {
+                       "fixture":  "Media-02",
+                       "check":  "Audio codec/profile",
+                       "passed":  true,
+                       "actual":  "opus, ",
+                       "expected":  "opus, "
+                   },
+                   {
+                       "fixture":  "Media-02",
+                       "check":  "Audio sample rate/channels/layout",
+                       "passed":  true,
+                       "actual":  "48000 Hz, 2 channels, stereo",
+                       "expected":  "48000 Hz, stereo"
+                   },
+                   {
+                       "fixture":  "Media-02",
+                       "check":  "Decoded audio duration",
+                       "passed":  true,
+                       "actual":  "18000 x 100 ms windows",
+                       "expected":  "18000-18001 windows"
+                   },
+                   {
+                       "fixture":  "Media-02",
+                       "check":  "Audio payload bitrate",
+                       "passed":  true,
+                       "actual":  "128.00 kbps",
+                       "expected":  "110-145 kbps around 128 kbps target"
+                   },
+                   {
+                       "fixture":  "Media-02",
+                       "check":  "Visual marker count and timing",
+                       "passed":  true,
+                       "actual":  "1800 samples; 180 visible markers",
+                       "expected":  "180 visible markers at 0, 10, ... 1790 seconds"
+                   },
+                   {
+                       "fixture":  "Media-02",
+                       "check":  "Audio marker count and timing",
+                       "passed":  true,
+                       "actual":  "180 decoded markers; baseline RMS 410.38",
+                       "expected":  "180 markers"
+                   },
+                   {
+                       "fixture":  "Media-02",
+                       "check":  "Audio/video marker alignment",
+                       "passed":  true,
+                       "actual":  "max measured offset 0.000s",
+                       "expected":  "\u003c= 0.150s"
+                   },
+                   {
+                       "fixture":  "Media-02",
+                       "check":  "Full-stream decode",
+                       "passed":  true,
+                       "actual":  "FFmpeg exit 0; log bytes 0",
+                       "expected":  "exit 0 with no decoder errors"
+                   },
+                   {
+                       "fixture":  "Both fixtures",
+                       "check":  "Identical H.264 video packet payloads",
+                       "passed":  true,
+                       "actual":  "eb3cb54db6536d0e44fa77bf3733fd0c01dbcbe167c15f6fd3fcd5417fdd017a; eb3cb54db6536d0e44fa77bf3733fd0c01dbcbe167c15f6fd3fcd5417fdd017a",
+                       "expected":  "matching packet-hash sequence"
+                   }
+               ],
+    "failures":  [
+
+                 ],
+    "fixtures":  [
+                     {
+                         "id":  "Media-01",
+                         "path":  "media/fixtures/h264-aac/source.mkv",
+                         "sizeBytes":  592438453,
+                         "sha256":  "12a1e8f5c8f567df3c5a8fc0e866d1a31b6e1868ea9f942732473403d5524ee8",
+                         "durationSeconds":  1800.021,
+                         "videoProfile":  "High",
+                         "videoLevel":  31,
+                         "videoBitrateKbps":  2500.62,
+                         "audioCodec":  "aac",
+                         "audioProfile":  "LC",
+                         "audioBitrateKbps":  127.94,
+                         "audioMarkers":  180,
+                         "videoPacketHashesSha256":  "eb3cb54db6536d0e44fa77bf3733fd0c01dbcbe167c15f6fd3fcd5417fdd017a",
+                         "maxAvOffsetSeconds":  0,
+                         "ffprobe":  {
+                                         "streams":  [
+                                                         {
+                                                             "index":  0,
+                                                             "codec_name":  "h264",
+                                                             "codec_long_name":  "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+                                                             "profile":  "High",
+                                                             "level":  31,
+                                                             "codec_type":  "video",
+                                                             "codec_tag_string":  "[0][0][0][0]",
+                                                             "codec_tag":  "0x0000",
+                                                             "mime_codec_string":  "avc1.64001f",
+                                                             "width":  1280,
+                                                             "height":  720,
+                                                             "coded_width":  1280,
+                                                             "coded_height":  720,
+                                                             "has_b_frames":  0,
+                                                             "sample_aspect_ratio":  "1:1",
+                                                             "display_aspect_ratio":  "16:9",
+                                                             "pix_fmt":  "yuv420p",
+                                                             "color_range":  "tv",
+                                                             "chroma_location":  "left",
+                                                             "field_order":  "progressive",
+                                                             "is_avc":  "true",
+                                                             "nal_length_size":  "4",
+                                                             "r_frame_rate":  "30/1",
+                                                             "avg_frame_rate":  "30/1",
+                                                             "time_base":  "1/1000",
+                                                             "start_pts":  0,
+                                                             "start_time":  "0.000000",
+                                                             "bits_per_raw_sample":  "8",
+                                                             "extradata_size":  43,
+                                                             "disposition":  {
+                                                                                 "default":  0,
+                                                                                 "dub":  0,
+                                                                                 "original":  0,
+                                                                                 "comment":  0,
+                                                                                 "lyrics":  0,
+                                                                                 "karaoke":  0,
+                                                                                 "forced":  0,
+                                                                                 "hearing_impaired":  0,
+                                                                                 "visual_impaired":  0,
+                                                                                 "clean_effects":  0,
+                                                                                 "attached_pic":  0,
+                                                                                 "timed_thumbnails":  0,
+                                                                                 "non_diegetic":  0,
+                                                                                 "captions":  0,
+                                                                                 "descriptions":  0,
+                                                                                 "metadata":  0,
+                                                                                 "dependent":  0,
+                                                                                 "still_image":  0,
+                                                                                 "multilayer":  0
+                                                                             },
+                                                             "tags":  {
+                                                                          "ENCODER":  "Lavc63.24.100 libx264",
+                                                                          "DURATION":  "00:30:00.000000000"
+                                                                      }
+                                                         },
+                                                         {
+                                                             "index":  1,
+                                                             "codec_name":  "aac",
+                                                             "codec_long_name":  "AAC (Advanced Audio Coding)",
+                                                             "profile":  "LC",
+                                                             "codec_type":  "audio",
+                                                             "codec_tag_string":  "[0][0][0][0]",
+                                                             "codec_tag":  "0x0000",
+                                                             "mime_codec_string":  "mp4a.40.2",
+                                                             "sample_fmt":  "fltp",
+                                                             "sample_rate":  "48000",
+                                                             "channels":  2,
+                                                             "channel_layout":  "stereo",
+                                                             "bits_per_sample":  0,
+                                                             "initial_padding":  1024,
+                                                             "seek_preroll":  1024,
+                                                             "r_frame_rate":  "0/0",
+                                                             "avg_frame_rate":  "0/0",
+                                                             "time_base":  "1/1000",
+                                                             "start_pts":  0,
+                                                             "start_time":  "0.000000",
+                                                             "extradata_size":  5,
+                                                             "disposition":  {
+                                                                                 "default":  0,
+                                                                                 "dub":  0,
+                                                                                 "original":  0,
+                                                                                 "comment":  0,
+                                                                                 "lyrics":  0,
+                                                                                 "karaoke":  0,
+                                                                                 "forced":  0,
+                                                                                 "hearing_impaired":  0,
+                                                                                 "visual_impaired":  0,
+                                                                                 "clean_effects":  0,
+                                                                                 "attached_pic":  0,
+                                                                                 "timed_thumbnails":  0,
+                                                                                 "non_diegetic":  0,
+                                                                                 "captions":  0,
+                                                                                 "descriptions":  0,
+                                                                                 "metadata":  0,
+                                                                                 "dependent":  0,
+                                                                                 "still_image":  0,
+                                                                                 "multilayer":  0
+                                                                             },
+                                                             "tags":  {
+                                                                          "ENCODER":  "Lavc63.24.100 aac",
+                                                                          "DURATION":  "00:30:00.021000000"
+                                                                      }
+                                                         }
+                                                     ],
+                                         "format":  {
+                                                        "filename":  "D:\\OpalLive\\MediaPipelineLayer\\media\\fixtures\\h264-aac\\source.mkv",
+                                                        "nb_streams":  2,
+                                                        "nb_programs":  0,
+                                                        "nb_stream_groups":  0,
+                                                        "format_name":  "matroska,webm",
+                                                        "format_long_name":  "Matroska / WebM",
+                                                        "start_time":  "0.000000",
+                                                        "duration":  "1800.021000",
+                                                        "size":  "592438453",
+                                                        "bit_rate":  "2633029",
+                                                        "probe_score":  100,
+                                                        "tags":  {
+                                                                     "ENCODER":  "Lavf63.16.100"
+                                                                 }
+                                                    }
+                                     }
+                     },
+                     {
+                         "id":  "Media-02",
+                         "path":  "media/fixtures/h264-opus/source.mkv",
+                         "sizeBytes":  592491232,
+                         "sha256":  "e8e3d717566d815a0c18123ad1c32cf519c7c97d0bf014bda85aefcfb5b20285",
+                         "durationSeconds":  1800.008,
+                         "videoProfile":  "High",
+                         "videoLevel":  31,
+                         "videoBitrateKbps":  2500.63,
+                         "audioCodec":  "opus",
+                         "audioProfile":  "",
+                         "audioBitrateKbps":  128,
+                         "audioMarkers":  180,
+                         "videoPacketHashesSha256":  "eb3cb54db6536d0e44fa77bf3733fd0c01dbcbe167c15f6fd3fcd5417fdd017a",
+                         "maxAvOffsetSeconds":  0,
+                         "ffprobe":  {
+                                         "streams":  [
+                                                         {
+                                                             "index":  0,
+                                                             "codec_name":  "h264",
+                                                             "codec_long_name":  "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+                                                             "profile":  "High",
+                                                             "level":  31,
+                                                             "codec_type":  "video",
+                                                             "codec_tag_string":  "[0][0][0][0]",
+                                                             "codec_tag":  "0x0000",
+                                                             "mime_codec_string":  "avc1.64001f",
+                                                             "width":  1280,
+                                                             "height":  720,
+                                                             "coded_width":  1280,
+                                                             "coded_height":  720,
+                                                             "has_b_frames":  0,
+                                                             "sample_aspect_ratio":  "1:1",
+                                                             "display_aspect_ratio":  "16:9",
+                                                             "pix_fmt":  "yuv420p",
+                                                             "color_range":  "tv",
+                                                             "chroma_location":  "left",
+                                                             "field_order":  "progressive",
+                                                             "is_avc":  "true",
+                                                             "nal_length_size":  "4",
+                                                             "r_frame_rate":  "30/1",
+                                                             "avg_frame_rate":  "30/1",
+                                                             "time_base":  "1/1000",
+                                                             "start_pts":  0,
+                                                             "start_time":  "0.000000",
+                                                             "bits_per_raw_sample":  "8",
+                                                             "extradata_size":  43,
+                                                             "disposition":  {
+                                                                                 "default":  0,
+                                                                                 "dub":  0,
+                                                                                 "original":  0,
+                                                                                 "comment":  0,
+                                                                                 "lyrics":  0,
+                                                                                 "karaoke":  0,
+                                                                                 "forced":  0,
+                                                                                 "hearing_impaired":  0,
+                                                                                 "visual_impaired":  0,
+                                                                                 "clean_effects":  0,
+                                                                                 "attached_pic":  0,
+                                                                                 "timed_thumbnails":  0,
+                                                                                 "non_diegetic":  0,
+                                                                                 "captions":  0,
+                                                                                 "descriptions":  0,
+                                                                                 "metadata":  0,
+                                                                                 "dependent":  0,
+                                                                                 "still_image":  0,
+                                                                                 "multilayer":  0
+                                                                             },
+                                                             "tags":  {
+                                                                          "ENCODER":  "Lavc63.24.100 libx264",
+                                                                          "DURATION":  "00:30:00.000000000"
+                                                                      }
+                                                         },
+                                                         {
+                                                             "index":  1,
+                                                             "codec_name":  "opus",
+                                                             "codec_long_name":  "Opus (Opus Interactive Audio Codec)",
+                                                             "codec_type":  "audio",
+                                                             "codec_tag_string":  "[0][0][0][0]",
+                                                             "codec_tag":  "0x0000",
+                                                             "mime_codec_string":  "opus",
+                                                             "sample_fmt":  "fltp",
+                                                             "sample_rate":  "48000",
+                                                             "channels":  2,
+                                                             "channel_layout":  "stereo",
+                                                             "bits_per_sample":  0,
+                                                             "initial_padding":  312,
+                                                             "seek_preroll":  3840,
+                                                             "r_frame_rate":  "0/0",
+                                                             "avg_frame_rate":  "0/0",
+                                                             "time_base":  "1/1000",
+                                                             "start_pts":  0,
+                                                             "start_time":  "0.000000",
+                                                             "extradata_size":  19,
+                                                             "disposition":  {
+                                                                                 "default":  0,
+                                                                                 "dub":  0,
+                                                                                 "original":  0,
+                                                                                 "comment":  0,
+                                                                                 "lyrics":  0,
+                                                                                 "karaoke":  0,
+                                                                                 "forced":  0,
+                                                                                 "hearing_impaired":  0,
+                                                                                 "visual_impaired":  0,
+                                                                                 "clean_effects":  0,
+                                                                                 "attached_pic":  0,
+                                                                                 "timed_thumbnails":  0,
+                                                                                 "non_diegetic":  0,
+                                                                                 "captions":  0,
+                                                                                 "descriptions":  0,
+                                                                                 "metadata":  0,
+                                                                                 "dependent":  0,
+                                                                                 "still_image":  0,
+                                                                                 "multilayer":  0
+                                                                             },
+                                                             "tags":  {
+                                                                          "ENCODER":  "Lavc63.24.100 libopus",
+                                                                          "DURATION":  "00:30:00.008000000"
+                                                                      }
+                                                         }
+                                                     ],
+                                         "format":  {
+                                                        "filename":  "D:\\OpalLive\\MediaPipelineLayer\\media\\fixtures\\h264-opus\\source.mkv",
+                                                        "nb_streams":  2,
+                                                        "nb_programs":  0,
+                                                        "nb_stream_groups":  0,
+                                                        "format_name":  "matroska,webm",
+                                                        "format_long_name":  "Matroska / WebM",
+                                                        "start_time":  "0.000000",
+                                                        "duration":  "1800.008000",
+                                                        "size":  "592491232",
+                                                        "bit_rate":  "2633282",
+                                                        "probe_score":  100,
+                                                        "tags":  {
+                                                                     "ENCODER":  "Lavf63.16.100"
+                                                                 }
+                                                    }
+                                     }
+                     }
+                 ]
+}

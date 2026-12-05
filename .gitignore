@@ -1,0 +1,3 @@
+# Generated media fixtures are local assets; commit metadata and validation evidence instead.
+media/fixtures/**/*.mkv
+media/fixtures/**/*.partial

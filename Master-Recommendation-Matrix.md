@@ -8,8 +8,9 @@ This document will evolve as Labs progress and decisions are approved. It record
 
 | Lab ID | Lab Name | Objective | Status | Documentation |
 |---|---|---|---|---|
+| MPL-LAB-001 | Base Media | Establish a standardized, reusable and validated media asset library for all MediaPipelineLayer Labs. | Assessment Completed | [GitHub folder](https://github.com/glive0/MediaPipelineLayer/tree/main/Labs/MPL-LAB-001-Base-Media) |
 
-No MediaPipelineLayer Labs have been formally registered. No Lab IDs or statuses are assigned yet.
+MPL-LAB-001 is the first registered MediaPipelineLayer Lab. No other Labs are registered.
 
 Use the status values **Proposed**, **In Progress**, **Assessment Completed**, **Recommendation Submitted**, **Under Review**, **Completed**, or **Archived**. Assign IDs sequentially in the form `MPL-LAB-001`, `MPL-LAB-002`, and so on. Link each Lab's Confluence page and GitHub folder when those locations are available.
 
